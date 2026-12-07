@@ -1,0 +1,7 @@
+site_name: PENPOS POS Hardware Integration Checklist
+site_description: Pre-deployment bench verification checklist for POS terminals, thermal printers, cash drawers, kiosks, and KDS displays by Shenzhen PENPOS Technology.
+site_url: https://penpos-hardware-checklist.readthedocs.io/
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
