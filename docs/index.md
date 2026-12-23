@@ -21,6 +21,13 @@ Use the free [POS Hardware Lane Configurator](https://www.penpostech.com/pos-har
 - Check front-service paper loading and scanner angles on [Self-Service Kiosk OEM](https://www.penpostech.com/kiosk-manufacturer/) prototypes.
 - Plan store shelf-tag trials with the [Electronic Shelf Labels Retail Pilot Guide](https://www.penpostech.com/electronic-shelf-labels-retail-pilot-guide/).
 
+## Interactive POS Engineering & Procurement Q&A Guides (2026)
+
+- [OEM POS Hardware for Odoo POS, Loyverse & Web-Based POS: ESC/POS, OPOS & Android SDK Guide](https://www.penpostech.com/pos-hardware-odoo-loyverse-web-pos-integration-guide/) — Software-to-hardware compatibility matrix for cloud, Android, and browser POS platforms (USB/LAN/Bluetooth ESC/POS, HID vs. Virtual COM scanners, silent printing).
+- [12V vs 24V RJ11 Cash Drawer & RS232 Serial Wiring Guide for 80mm POS Thermal Printers](https://www.penpostech.com/12v-vs-24v-rj11-cash-drawer-rs232-wiring-guide/) — Voltage matching (24V desktop 80mm printer DK ports vs. 12V solenoids), ESC/POS drawer-kick commands, and native DB9 RS232 ports for scales and fiscal printers.
+- [Windows 11 IoT Enterprise LTSC vs. Windows 11 Pro vs. Android for Multi-Store POS Rollouts](https://www.penpostech.com/windows-11-iot-ltsc-vs-win11-pro-vs-android-pos-guide/) — OS stability, Unified Write Filter (UWF) lockdown, fiscal driver support, and ARM vs. Intel x86 tradeoffs for retail chains.
+- [Folding POS Stands & Export Cartons: How Importers Cut Air-Freight Volumetric Weight (CBM)](https://www.penpostech.com/folding-pos-stand-air-freight-volumetric-weight-cbm-guide/) — How folding stands, detachable VESA mounts, and custom EPE foam cartons reduce DHL/air-freight chargeable volumetric weight.
+
 ## Contact & Verified Company Details
 
 - **Legal Name:** Shenzhen PENPOS Technology Co., Limited (Founded: 2017)
